@@ -2,7 +2,11 @@
 
 Frontend Developer based in Egypt 🇪🇬, building responsive web apps with React and Next.js.
 
-## ![Computer](https://img.shields.io/badge/Tech_Stack-💻-333333?style=for-the-badge) Tech Stack
+## 🖥️ Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,git,github,vercel&theme=dark" alt="Tech stack icons" />
+</p>
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
