@@ -2,7 +2,7 @@
 
 Frontend Developer based in Egypt, building responsive web apps with React and Next.js.
 
-## 🖥️ Tech Stack
+## 🛠️ Tech Stack
 
 
 
