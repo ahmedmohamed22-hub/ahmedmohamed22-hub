@@ -18,11 +18,9 @@ Frontend Developer based in Egypt 🇪🇬, building responsive web apps with Re
 **[FreshCart](https://fresh-cart-eight-red.vercel.app/)**: a full e-commerce app with authentication, cart, wishlist, checkout (cash and Stripe), and order history.
 Built with Next.js, TypeScript, Tailwind CSS, shadcn/ui, React Hook Form, Zod, and NextAuth.
 
-## 🌱 Currently Learning
 
-Next.js (App Router, Server Actions) and advanced TypeScript.
 
 ## 📫 Contact
 
-- LinkedIn: [your-link]
-- Email: [your-email]
+- LinkedIn: [https://www.linkedin.com/in/ahmed-mohamed-3044891b3/]
+- Email: [am953297@gmail.com]
