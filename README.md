@@ -22,5 +22,9 @@ Built with Next.js, TypeScript, Tailwind CSS, shadcn/ui, React Hook Form, Zod, a
 
 ## 📫 Contact
 
-- LinkedIn: [https://www.linkedin.com/in/ahmed-mohamed-3044891b3/]
-- Email: [am953297@gmail.com]
+<a href="https://www.linkedin.com/in/ahmed-mohamed-3044891b3/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:am953297@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
